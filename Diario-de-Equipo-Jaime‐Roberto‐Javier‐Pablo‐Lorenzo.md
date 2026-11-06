@@ -17,10 +17,10 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: 2
-* Total de reuniones presenciales: 2h 30mins
+* Total de reuniones: 3
+* Total de reuniones presenciales: 3h 30mins
 * Total de reuniones virtuales: 0
-* Total de tiempo empleado en reuniones presenciales: 2h 30mins
+* Total de tiempo empleado en reuniones presenciales: 3h 30mins
 * Total de tiempo empleado en reuniones virtuales: 0h 0mins
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes

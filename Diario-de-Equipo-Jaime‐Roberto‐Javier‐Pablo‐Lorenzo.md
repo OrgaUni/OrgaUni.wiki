@@ -8,11 +8,13 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 * Curso escolar: 2026/2027
 * Asignatura: Ingeniería del Software - Inteligencia Artificial
 ## Miembros del grupo (en orden alfabético según apellido): 
+* [González Carrasco, Pablo](https://github.com/pabgoncar)
 * [Marañón Piñero, Lorenzo](https://github.com/lorenzomaranon)
 * [Martín Carmona, Roberto](https://github.com/Robertomartin-7)
-* [Portillo Velasco, Javier](https://github.com/javiporti)
 * [Martín Palomino, Jaime](https://github.com/Jaiime07)
-* [González Carrasco, Pablo](https://github.com/pabgoncar)
+* [Portillo Velasco, Javier](https://github.com/javiporti)
+
+
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: 2
